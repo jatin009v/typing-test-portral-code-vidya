@@ -1,0 +1,12 @@
+{
+  "name": "typing-test-portal",
+  "version": "1.0.0",
+  "scripts": {
+    "install-backend": "cd backend/functions && npm install",
+    "install-frontend": "cd frontend && npm install",
+    "install-all": "npm run install-backend && npm run install-frontend",
+    "dev-backend": "cd backend/functions && npm run serve",
+    "dev-frontend": "cd frontend && npm start",
+    "deploy-backend": "cd backend/functions && npm run deploy"
+  }
+}
